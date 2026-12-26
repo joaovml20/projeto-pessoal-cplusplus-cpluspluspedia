@@ -6,7 +6,7 @@
 // por exemplo, a função std::cout que será mostrado em seguida vem desta linha, sem ela
 // std::cout não funcionaria
 
-// o comando abaixo é a função principal do nosso programar, ela que executará maior parte do 
+// o comando abaixo é a função principal do nosso programar, ela que executará maior parte do
 // programar, seu bloco de comandos, ou seja, onde ficara seu codigo é iniciado pela chave
 // "{" e o fim do bloco é na chave "}"
 int main(){
@@ -23,3 +23,11 @@ int main(){
 	// do programar, lembre-se do ponto e virgula no final devido a sintaxe de c++
 }
 // fim do bloco de comandos da função main
+
+// para executar esse arquivo no terminal, primeiro, com o terminal localizado na pasta onde tem
+// esse arquivo, verifique se o compilador g++ esta disponivel, com o comando "g++ -v"
+// se retornar a versao, significar que esta disponivel, agora com ele disponivel, use o
+// comando "g++ estruturaBasica.cpp -o estruturaBasica" e assim sera criado um arquivo com
+// a extensao ".exe" que para executar ainda com o terminal localizado na pasta do arquivo
+// use o comando "./estruturaBasica" assim sera executado todo o codigo deste arquivo
+// que no caso e so uma mensagem
