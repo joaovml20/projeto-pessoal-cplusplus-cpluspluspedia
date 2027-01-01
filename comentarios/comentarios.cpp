@@ -1,4 +1,4 @@
-/ para fazer comentarios em c++, use "//" no inicio da linha
+// para fazer comentarios em c++, use "//" no inicio da linha
 // um exemplo e esta propria linha de codigo
 // comentarios sao uteis para passar menssagens em meio ao codigo
 // sem afetar-lo, pos comentarios sao ignorados na compilacao/execucao

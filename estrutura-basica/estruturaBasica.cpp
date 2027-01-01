@@ -15,12 +15,12 @@ int main(){
 	// acima é a execução de uma função, std::cout, que exibirá uma mensagem no terminal
 	// a mensagem por sua vez é passada entre parenteses, "Ola mundo" será exibido no terminal
 	// após isso, será executado outra função, std::endl, essa apenas pular uma linha e por fim
-	// ponto e virgula para indicar o fim das funções, sempre preste atenção na sintaxe
+	// ponto e vírgula para indicar o fim das funções, sempre preste atenção na sintaxe
 	// desde os dois pontos, os sinais de menor que e os pontos e virgula
 
 	return 0;
-	// acima é a função return com o numero zero, nesse caso, ela está apenas sinalizando fim
-	// do programar, lembre-se do ponto e virgula no final devido a sintaxe de c++
+	// acima é a função return com o número zero, nesse caso, ela está apenas sinalizando fim
+	// do programar, lembre-se do ponto e virgula no final devido à sintaxe de c++
 }
 // fim do bloco de comandos da função main
 
